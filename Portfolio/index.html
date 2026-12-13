@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Josh Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-image-wrapper">
+          <img src="portfolio main page.jpg" alt="Profile Photo" class="profile-photo" />
+        </div>
+
+        <div class="hero-content">
+          <h1>Hi, I'm <span class="highlight">Anthony</span></h1>
+          <p class="subtitle">Aspiring UI/UX Designer • Networking Enthusiast • Software QA</p>
+          <p class="description">
+            Creating intuitive user interfaces, exploring computer networking, and building reliable software solutions.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn primary magnetic-btn">
+              <span>View Projects</span>
+              <span class="btn-icon">↓</span>
+            </a>
+            <a href="#contact" class="btn secondary magnetic-btn">
+              <span>Get in Touch</span>
+              <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am an aspiring UI/UX designer passionate about creating intuitive, user-centered digital experiences through thoughtful layout and visual design. Alongside design, I am eager to grow my technical skills in computer networking exploring network configuration, system diagnostics, and reliable connectivity while applying quality assurance principles to build dependable solutions.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>UI and UX</h3>
+          <p>Figma, Adobe XD, Canva, Wireframing &amp; Prototyping (Beginner App)</p>
+        </div>
+        <div class="skill-card">
+          <h3>Quality Assurance</h3>
+          <p>Playwright, Selenium, Postman, Manual &amp; Automated Testing (Beginner App)</p>
+        </div>
+        <div class="skill-card">
+          <h3>IoT &amp; Networking</h3>
+          <p>Cisco Packet Tracer, Wireshark, ESP32, Network Diagnostics (Beginner App)</p>
+        </div>
+      </div>
+    </section>
+
+   <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2>Featured Projects</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="iot">IoT &amp; Hardware</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="iot" onclick="window.open('https://aquasync20.vercel.app/customer/shop', '_blank')" style="cursor: pointer;">
+          <h3>AquaSync Monitoring System</h3>
+          <p>Automated IoT aquarium monitor utilizing ESP32, temperature/pH/turbidity sensors, servo feeders, and real-time Firebase telemetry.</p>
+          <span class="tag">ESP32</span>
+          <span class="tag">Firebase</span>
+          <span class="tag">IoT</span>
+          <a href="https://aquasync20.vercel.app/customer/shop" target="_blank" rel="noopener noreferrer" class="tag" style="text-decoration: none;">Visit Website ↗</a>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <h3>QReserve Booking Platform</h3>
+          <p>Web-based reservation management system built to digitize guest bookings, availability tracking, and check-in workflows.</p>
+          <span class="tag">HTML/CSS/JS</span>
+          <span class="tag">Database</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="contact-form" class="contact-form">
+        <input type="text" name="name" id="name" placeholder="Your Name" required />
+        <input type="email" name="email" id="email" placeholder="Your Email" required />
+        <textarea name="message" id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Portfolio. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
